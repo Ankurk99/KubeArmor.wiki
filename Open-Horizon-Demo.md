@@ -550,3 +550,4 @@ spec:
 ```jsx
 kamrmor vm policy add kubearmor_policies__container_namespace_homeassistant_autopol-system-3176082864.yaml
 ```
+The homeassistant will now run in a least-permissive state, allowing access to the essential resources only.
